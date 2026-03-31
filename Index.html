@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SaShkt Manav Sanstha</title>
+    <style>
+        body {
+	font-family: Arial, sans-serif;
+	margin: 0;
+	padding: 0;
+	background-color: #f4f4f4;
+	color: #333;
+	margin-bottom: 20px;
+	margin-left: 20px;
+	margin-top: 20px;
+	margin-right: 20px;
+}
+        header {background-color: #007bff; color: white; padding: 10px;}
+
+		.logo-row {display: flex; align-items: center;  gap: 15px;}
+		.site-title {    font-size: 26px;    font-weight: bold;}
+		.nav-row {    margin-top: 10px;    display: flex;    flex-wrap: wrap;    gap: 15px;}
+		.nav-row a {    color: white;    text-decoration: none;    padding: 8px 12px;}
+		.nav-row a:hover {    background-color: #0056b3;    border-radius: 4px;}
+        .logo { font-size: 24px; font-weight: bold; display: flex; align-items: Center; }
+		.logo1 {font-size: 24px; font-weight: bold;}
+        nav {  }
+        nav a { color: white; text-decoration: none; margin: 0 18px; padding: 7px; }
+        nav a:hover { background-color: #0056b3; }
+        .hamburger { display: none; font-size: 24px; cursor: pointer; }
+        .nav-menu { width: 100%;  margin-top: 10px; }
+        .nav-menu.active { display: block; position: absolute; top: 60px; right: 0; background-color: #007bff; width: 100%; }
+        .nav-menu.active a { display: block; margin: 0; padding: 15px; }
+        main { padding: 20px; max-width: 1200px; margin: 0 auto; }
+        section { display: none; }
+        section.active { display: block; }
+        .hero { background-image: url('https://images.unsplash.com/photo-1559027615-cd4628902d4a?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80'); background-size: cover; height: 300px; display: flex; align-items: center; justify-content: center; color: white; text-align: center; }
+        .hero h1 { font-size: 48px; }
+        .content { margin: 20px 0; }
+        .image { width: 100%; max-width: 400px; height: auto; margin: 20px 0; }
+        form { background-color: white; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        form input, form textarea, form select { width: 100%; padding: 10px; margin: 10px 0; border: 1px solid #ccc; border-radius: 4px; }
+        form button { background-color: #007bff; color: white; padding: 10px; border: none; border-radius: 4px; cursor: pointer; }
+        form button:hover { background-color: #0056b3; }
+        footer { background-color: #333; color: white; text-align: center; padding: 10px; }
+        @media (max-width: 768px) { .hamburger { display: block; } .nav-menu { display: none; } .hero h1 { font-size: 32px; } }
+    .logo1 {font-size: 24px; font-weight: bold; flex; justify-content: space-between; align-items: Center; }
+	
+    </style>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"></head>
+<body>
+    <header>
+      <nav>
+            <div class="hamburger" onClick="toggleMenu()">&#9776;</div>
+            <div class="nav-menu">
+                <div class="logo"> 
+                  <div align="left"><img src="logo.png" alt="Logo Image" width="155" height="98" class="logo1"></div>
+				  <div align="right">SaShkt Manav Sanstha</div>
+                </div>
+                <p><a href="javascript:void(0)" onclick="showSection('home')">Home</a>
+				<a href="#" onClick="showSection('about')">About Us</a>
+                    <a href="#" onClick="showSection('what-we-do')">What We Do</a>
+                    <a href="#" onClick="showSection('add-member')">Add New Member</a>
+                    <a href="#" onClick="showSection('payment')">Payment</a>
+                  <a href="#" onClick="showSection('contact')">Contact Us</a> </p>
+            </div>
+      </nav>
+</header>
+
+    <main>
+        <section id="home" class="active">
+            <div class="hero">
+                <h1>Welcome to SaShkt Manav Sanstha</h1>
+            </div>
+            <p>Empowering humanity through compassion and action.</p>
+        </section>
+
+        <section id="about">
+            <h2>About Us</h2>
+            <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="About Us Image" class="image">
+            <p>SaShkt Manav Sanstha is a non-profit organization dedicated to improving lives through education, healthcare, and community support. Founded in 2020, we have helped thousands in underserved areas.</p>
+        </section>
+
+        <section id="what-we-do">
+            <h2>What We Do</h2>
+            <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="What We Do Image" class="image">
+            <ul>
+                <li>Provide education to underprivileged children.</li>
+                <li>Offer healthcare services in rural areas.</li>
+                <li>Support disaster relief efforts.</li>
+                <li>Promote sustainable development.</li>
+            </ul>
+        </section>
+
+        <section id="add-member">
+            <h2>Add New Member</h2>
+            <form id="memberForm">
+                <input type="text" id="name" placeholder="Full Name" required>
+                <input type="email" id="email" placeholder="Email" required>
+                <input type="tel" id="phone" placeholder="Phone Number" required>
+                <input type="text" id="address" placeholder="Address" required>
+                <select id="membershipType" required>
+                    <option value="">Select Membership Type</option>
+                    <option value="Volunteer">Volunteer</option>
+                    <option value="Donor">Donor</option>
+                    <option value="Partner">Partner</option>
+                </select>
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+
+        <section id="payment">
+            <h2>Payment</h2>
+            <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Payment Image" class="image">
+            <p>Support our cause by making a donation. We accept payments via bank transfer, UPI, or online gateways.</p>
+            <p>Account Details: [Insert your bank details here]</p>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <form id="contactForm">
+                <input type="text" id="contactName" placeholder="Your Name" required>
+                <input type="email" id="contactEmail" placeholder="Your Email" required>
+                <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 SaShkt Manav Sanstha. All rights reserved. | Email: info@sashktmanav.org | Phone: +91-1234567890</p>
+    </footer>
+
+    <script>
+        function showSection(sectionId) {
+            document.querySelectorAll('section').forEach(sec => sec.classList.remove('active'));
+            document.getElementById(sectionId).classList.add('active');
+            document.querySelector('.nav-menu').classList.remove('active'); // Close menu on mobile
+        }
+
+        function toggleMenu() {
+            document.querySelector('.nav-menu').classList.toggle('active');
+        }
+
+        // Form submission to Google Sheets
+        document.getElementById('memberForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const data = {
+                name: document.getElementById('name').value,
+                email: document.getElementById('email').value,
+                phone: document.getElementById('phone').value,
+                address: document.getElementById('address').value,
+                membershipType: document.getElementById('membershipType').value
+            };
+            fetch('YOUR_GOOGLE_APPS_SCRIPT_URL', {
+                method: 'POST',
+				mode: 'no-cors',
+                body: JSON.stringify(data),
+                headers: { 'Content-Type': 'application/json' }
+            }).then(() => alert('Member added successfully!')).catch(() => alert('Error submitting form.'));
+        });
+
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const data = {
+                name: document.getElementById('contactName').value,
+                email: document.getElementById('contactEmail').value,
+                message: document.getElementById('message').value
+            };
+            fetch('YOUR_GOOGLE_APPS_SCRIPT_URL', {
+                method: 'POST',
+				mode: 'no-cors',
+                body: JSON.stringify(data),
+                headers: { 'Content-Type': 'application/json' }
+            }).then(() => alert('Message sent successfully!')).catch(() => alert('Error submitting form.'));
+        });
+    </script>
+</body>
+</html>
